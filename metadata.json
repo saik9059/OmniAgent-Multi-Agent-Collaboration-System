@@ -1,0 +1,5 @@
+{
+  "name": "OmniAgent: Multi-Agent Collaboration System",
+  "description": "An advanced multi-agent AI system featuring specialized Planner, Coder, Tester, and Reviewer agents that collaborate in real-time to solve complex programming and research tasks using the Gemini 3 Pro model.",
+  "requestFramePermissions": []
+}
